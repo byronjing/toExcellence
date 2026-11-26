@@ -27,6 +27,8 @@ test("角色隔离、审批、练习、考试截止及历史快照", async (t) =
     f.endsWith("_local_sync_mastery_export.sql"),
   );
   await db.exec(readFileSync("supabase/migrations/" + migration, "utf8"));
+  await db.exec(readFileSync("supabase/migrations/20261124230000_wrong_mastery_scope.sql", "utf8"));
+  await db.exec(readFileSync("supabase/migrations/20261126120000_memorize.sql", "utf8"));
   const admin = "00000000-0000-4000-8000-000000000001",
     alice = "00000000-0000-4000-8000-000000000002",
     bob = "00000000-0000-4000-8000-000000000003";
@@ -73,6 +75,14 @@ test("角色隔离、审批、练习、考试截止及历史快照", async (t) =
   await rpc(admin, "import", example);
   const b = example.id,
     unit = "intro";
+  const beforeMemorize = await rpc(alice, "home");
+  const cards = await rpc(alice, "memorize", { bank: b, unit });
+  assert.equal(cards.length, 3);
+  assert.deepEqual(cards[0].answer, ["A"]);
+  const afterMemorize = await rpc(alice, "home");
+  assert.deepEqual(afterMemorize.history, beforeMemorize.history);
+  assert.deepEqual(afterMemorize.mistakes, beforeMemorize.mistakes);
+  await assert.rejects(rpc(null, "memorize", { bank: b, unit }), /登录/);
   const start = (mode, extra = {}) =>
     rpc(alice, "start", { bank: b, unit, mode, ...extra });
   const ans = (s, a) =>

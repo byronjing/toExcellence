@@ -27,6 +27,7 @@ export default function Dashboard({
   const h = localHome(home, uid, api<Run>);
   const [query, setQuery] = useState(""),
     [level, setLevel] = useState(-1),
+    [practiceLevel, setPracticeLevel] = useState("all"),
     [filterUnit, setFilterUnit] = useState("");
   const [selected, setSelected] = useState<string[]>([]),
     [exporting, setExporting] = useState(false),
@@ -75,6 +76,7 @@ export default function Dashboard({
         mode,
         unit: unit || b?.units[0]?.id,
         plan: plan || plans[0]?.id,
+        ...(mode === "wrong" ? { masteryLevel: practiceLevel } : {}),
       });
       go("run/" + s.id);
     } catch (e) {
@@ -161,6 +163,16 @@ export default function Dashboard({
           )}
         </div>
         {mode === "wrong" && (
+          <label>
+            重练范围
+            <select value={practiceLevel} onChange={(e) => setPracticeLevel(e.target.value)}>
+              <option value="all">全部错题</option>
+              <option value="0">未评分</option>
+              {[1, 2, 3].map((n) => <option key={n} value={n}>{n}星</option>)}
+            </select>
+          </label>
+        )}
+        {mode === "wrong" && (
           <p>
             待重练 {mistakes.filter((m) => m.mastery < 3).length} 题 · 已掌握{" "}
             {mistakes.filter((m) => m.mastery === 3).length} 题
@@ -175,11 +187,8 @@ export default function Dashboard({
             busy ||
             !b ||
             (mode === "exam" && !plans.length) ||
-            (mode === "wrong" &&
-              !mistakes.some((m) => m.mastery < 3) &&
-              !h.history.some(
-                (s) => s.mode === "wrong" && s.bank === b?.id && !s.finished,
-              ))
+            (mode === "wrong" && !mistakes.length &&
+              !h.history.some((s) => s.mode === "wrong" && s.bank === b?.id && !s.finished))
           }
           onClick={start}
         >

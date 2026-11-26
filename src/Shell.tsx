@@ -5,6 +5,7 @@ import Dashboard from "./Dashboard";
 import { flushAll } from "./practiceSync";
 import Admin from "./Admin";
 import Practice from "./Practice";
+import Memorize from "./Memorize";
 import { Action, IconAction, SymbolIcon, md } from "./material";
 
 const destinations = [
@@ -12,6 +13,7 @@ const destinations = [
   ["unit", "单元练习", "edit"],
   ["exam", "抽题模拟", "edit_note"],
   ["wrong", "错题重练", "check_box"],
+  ["memorize", "背题", "menu_book"],
 ] as const;
 type Entry = { favorite: boolean; tag: string };
 type Library = Record<string, Entry>;
@@ -336,6 +338,8 @@ export default function Shell({
               </>
             ) : page === "admin" && h.user.admin ? (
               <Admin home={h} refresh={refresh} />
+            ) : page === "memorize" ? (
+              <Memorize home={h} initialBank={bankId} />
             ) : page === "run" ? (
               <Practice key={bankId} uid={uid} id={bankId} />
             ) : (

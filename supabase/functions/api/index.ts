@@ -19,6 +19,7 @@ const reply = (data: unknown, status = 200) =>
 const email = (name: string) => name + "@users.toexcellence.invalid";
 const allowed = new Set([
   "home",
+  "memorize",
   "sync",
   "rate",
   "export",

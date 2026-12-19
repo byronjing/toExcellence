@@ -1,3 +1,4 @@
+import { UnitStudy, ExamStudy } from "./UnitStudy";
 import { useEffect, useState } from "react";
 import { api, go, modes, type Home, type Run } from "./api";
 import { flushAll, localHome } from "./practiceSync";
@@ -178,8 +179,12 @@ export default function Dashboard({
             {mistakes.filter((m) => m.mastery === 3).length} 题
           </p>
         )}
+        {mode === "exam" && b?.id === "maogai-2023-12" && <ExamStudy bank={b} />}
         {mode === "exam" && !plans.length && (
           <p>管理员尚未发布本题库的组卷方案。</p>
+        )}
+        {mode === "unit" && b?.id === "maogai-2023-12" && (
+          <UnitStudy key={unit} id={unit || b.units[0]?.id} />
         )}
         <button
           className="primary"
@@ -192,7 +197,7 @@ export default function Dashboard({
           }
           onClick={start}
         >
-          开始或继续练习 <ChevronRight size={17} />
+          {mode === "unit" && b?.id === "maogai-2023-12" ? "开始本单元测验" : "开始或继续练习"} <ChevronRight size={17} />
         </button>
         {err && <p role="alert">{err}</p>}
       </section>

@@ -1,0 +1,15 @@
+.unitStudy { margin: 20px 0; line-height:1.65; overflow-wrap:anywhere; }
+.unitStudy h2 { font-size:1.2rem; margin:4px 0 12px; }
+.unitStudy small,.unitStudy summary { color:var(--primary); font-weight:600; }
+.unitStudy summary { cursor:pointer; padding:10px 4px; }
+.unitStudy ul { padding-left:1.15em; margin:6px 0; }
+.unitStudy li { margin:6px 0; }
+.unitStudy button { padding:10px 16px; margin:3px 6px 3px 0; background:var(--primaryContainer); color:var(--onPrimaryContainer); white-space:normal; }
+.unitStudy button[aria-pressed=true] { background:var(--primary); color:var(--onPrimary); }
+.studyBranches { margin:12px 0 6px 6px; border-left:2px solid var(--primary); padding-left:17px; }
+.studyBranches details,.studyCheck { background:var(--surface); border-radius:16px; padding:4px 14px; margin:10px 0; position:relative; }
+.studyBranches details::before { content:""; position:absolute; left:-18px; width:18px; top:26px; border-top:2px solid var(--primary); }
+.studyBranches summary span { display:block; color:var(--onSurface); font-size:.9rem; font-weight:400; }
+.studyCheck { padding:16px; }
+.studyCheck p { margin:8px 0; }
+.unitStudy textarea {display:block; width:100%; box-sizing:border-box; font:inherit; padding:10px; margin:8px 0; border-radius:12px;} .unitStudy details details {padding-left:10px; border-left:2px solid var(--primaryContainer)}

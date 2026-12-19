@@ -1,3 +1,4 @@
+import { isUnlisted, listedHome, UnlistedCourse } from "./catalog";
 import { useEffect, useRef, useState } from "react";
 import type { MdMenu } from "@material/web/menu/menu.js";
 import { api, db, go, type Run, type Bank, type Home } from "./api";
@@ -82,7 +83,7 @@ function BankCard({
 }
 export default function Shell({
   uid,
-  home: h,
+  home,
   route,
   error,
   refresh,
@@ -93,6 +94,7 @@ export default function Shell({
   error: string;
   refresh: () => void;
 }) {
+  const h = listedHome(home);
   const [page, bankId] = route.split("/"),
     [wide, setWide] = useState(() => innerWidth >= 760),
     [scrolled, setScrolled] = useState(false);
@@ -338,6 +340,8 @@ export default function Shell({
               </>
             ) : page === "admin" && h.user.admin ? (
               <Admin home={h} refresh={refresh} />
+            ) : isUnlisted(bankId) ? (
+              <UnlistedCourse />
             ) : page === "memorize" ? (
               <Memorize home={h} initialBank={bankId} />
             ) : page === "run" ? (

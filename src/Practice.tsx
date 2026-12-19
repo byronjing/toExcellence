@@ -1,3 +1,4 @@
+import { isUnlisted, UnlistedCourse } from "./catalog";
 import { useEffect, useState, useRef, useMemo } from "react";
 import { api, go, modes, types, type Run } from "./api";
 import { practiceSync } from "./practiceSync";
@@ -114,6 +115,7 @@ export default function Practice({ id, uid }: { id: string; uid: string }) {
         {err && <button onClick={() => act("get")}>重试</button>}
       </section>
     );
+  if (isUnlisted(run.bank)) return <UnlistedCourse />;
   const exam = run.mode === "exam",
     idx = run.finished ? review : run.pos,
     q = run.items[idx],

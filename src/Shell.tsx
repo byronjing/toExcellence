@@ -4,7 +4,7 @@ import type { MdMenu } from "@material/web/menu/menu.js";
 import { api, db, go, type Run, type Bank, type Home } from "./api";
 import Dashboard from "./Dashboard";
 import { flushAll } from "./practiceSync";
-import Admin from "./Admin";
+import Admin, { AdminStats } from "./Admin";
 import Practice from "./Practice";
 import Memorize from "./Memorize";
 import { Action, IconAction, SymbolIcon, md } from "./material";
@@ -339,7 +339,7 @@ export default function Shell({
                 )}
               </>
             ) : page === "admin" && h.user.admin ? (
-              <Admin home={h} refresh={refresh} />
+              bankId === "stats" ? <AdminStats /> : <Admin home={h} refresh={refresh} />
             ) : isUnlisted(bankId) ? (
               <UnlistedCourse />
             ) : page === "memorize" ? (

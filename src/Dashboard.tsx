@@ -1,6 +1,7 @@
 import { UnitStudy, ExamStudy } from "./UnitStudy";
 import { useEffect, useState } from "react";
-import { api, go, modes, type Home, type Run } from "./api";
+import { api, db, go, modes, type Home, type Run } from "./api";
+import { unitOption, selectableUnits, selectedUnitId, type UnitCounts } from "./unitProgress";
 import { flushAll, localHome } from "./practiceSync";
 import { exportMistakes } from "./mistakeExport";
 import { ChevronRight } from "./material";
@@ -15,7 +16,7 @@ export default function Dashboard({
   initialMode: string;
   initialBank?: string;
 }) {
-  const [, rerender] = useState(0);
+  const [revision, rerender] = useState(0);
   useEffect(() => {
     const refresh = () => rerender((n) => n + 1);
     window.addEventListener("study-local", refresh);
@@ -39,11 +40,33 @@ export default function Dashboard({
     [plan, setPlan] = useState(""),
     [err, setErr] = useState(""),
     [busy, setBusy] = useState(false);
+  const [onlyIncomplete, setOnlyIncomplete] = useState(false);
+  const [progress, setProgress] = useState<{bank: string; uid: string; counts: UnitCounts | null; error: boolean} | null>(null);
   const b = h.banks.find((b) => b.id === bid) || h.banks[0],
     plans = h.plans.filter((p) => p.bank === b?.id),
     mistakes = h.mistakes
       .filter((m) => m.bank === b?.id)
       .sort((a, b) => a.mastery - b.mastery || a.id.localeCompare(b.id));
+  useEffect(() => {
+    if (mode !== "unit" || !b) return;
+    let live = true;
+    const bankId = b.id;
+    void db.functions.invoke("unit-progress", {body:{bank:bankId}})
+      .then(({data,error}) => {
+        if (!live) return;
+        if (error || !data || typeof data !== "object" || Array.isArray(data)) {
+          setProgress({bank:bankId,uid,counts:null,error:true});
+        } else {
+          setProgress({bank:bankId,uid,counts:data as UnitCounts,error:false});
+        }
+      })
+      .catch(() => { if(live) setProgress({bank:bankId,uid,counts:null,error:true}); });
+    return () => { live = false; };
+  }, [uid,mode,b?.id,home,revision]);
+  const currentProgress = progress?.bank === b?.id && progress?.uid === uid ? progress : null;
+  const counts = currentProgress?.counts ?? null;
+  const units = selectableUnits(b?.units || [], counts, onlyIncomplete);
+  const activeUnit = selectedUnitId(units,unit);
   const visible = mistakes.filter(
     (m) =>
       (level < 0 || m.mastery === level) &&
@@ -75,7 +98,7 @@ export default function Dashboard({
       const s = await api<Run>("start", {
         bank: b?.id,
         mode,
-        unit: unit || b?.units[0]?.id,
+        unit: mode === "unit" ? activeUnit : unit || b?.units[0]?.id,
         plan: plan || plans[0]?.id,
         ...(mode === "wrong" ? { masteryLevel: practiceLevel } : {}),
       });
@@ -136,12 +159,13 @@ export default function Dashboard({
             <label>
               学习单元
               <select
-                value={unit || b?.units[0]?.id || ""}
+                value={activeUnit}
                 onChange={(e) => setUnit(e.target.value)}
               >
-                {b?.units.map((u) => (
+                {!units.length && <option value="">暂无未完成单元</option>}
+                {units.map((u) => (
                   <option key={u.id} value={u.id}>
-                    {u.name} · {u.count} 题
+                    {unitOption(u,counts)}
                   </option>
                 ))}
               </select>
@@ -163,6 +187,16 @@ export default function Dashboard({
             </label>
           )}
         </div>
+        {mode === "unit" && (
+          <div className="spread" style={{flexWrap:"wrap", gap:8, margin:"8px 0 16px"}}>
+            <label style={{display:"flex",alignItems:"center",gap:8}}>
+              <input type="checkbox" style={{width:"auto",margin:0}} checked={onlyIncomplete} disabled={!counts}
+                onChange={e=>setOnlyIncomplete(e.target.checked)} />
+              仅显示未做完的单元
+            </label>
+            <small>{counts ? "按本账号已同步作答数去重统计" : currentProgress?.error ? "进度暂不可用" : "正在读取进度…"}</small>
+          </div>
+        )}
         {mode === "wrong" && (
           <label>
             重练范围
@@ -183,14 +217,15 @@ export default function Dashboard({
         {mode === "exam" && !plans.length && (
           <p>管理员尚未发布本题库的组卷方案。</p>
         )}
-        {mode === "unit" && b?.id === "maogai-2023-12" && (
-          <UnitStudy key={unit} id={unit || b.units[0]?.id} />
+        {mode === "unit" && b?.id === "maogai-2023-12" && activeUnit && (
+          <UnitStudy key={activeUnit} id={activeUnit} />
         )}
         <button
           className="primary"
           disabled={
             busy ||
             !b ||
+            (mode === "unit" && !activeUnit) ||
             (mode === "exam" && !plans.length) ||
             (mode === "wrong" && !mistakes.length &&
               !h.history.some((s) => s.mode === "wrong" && s.bank === b?.id && !s.finished))

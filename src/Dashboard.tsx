@@ -1,4 +1,5 @@
 import { UnitStudy, ExamStudy } from "./UnitStudy";
+import { CartographyStudy, CARTOGRAPHY_BANK } from "./CartographyStudy";
 import { useEffect, useState } from "react";
 import { api, db, go, modes, type Home, type Run } from "./api";
 import { unitOption, selectableUnits, selectedUnitId, type UnitCounts } from "./unitProgress";
@@ -220,6 +221,9 @@ export default function Dashboard({
         {mode === "unit" && b?.id === "maogai-2023-12" && activeUnit && (
           <UnitStudy key={activeUnit} id={activeUnit} />
         )}
+        {mode === "unit" && b?.id === CARTOGRAPHY_BANK && activeUnit && (
+          <CartographyStudy key={activeUnit} id={activeUnit} />
+        )}
         <button
           className="primary"
           disabled={
@@ -232,7 +236,7 @@ export default function Dashboard({
           }
           onClick={start}
         >
-          {mode === "unit" && b?.id === "maogai-2023-12" ? "开始本单元测验" : "开始或继续练习"} <ChevronRight size={17} />
+          {mode === "unit" && (b?.id === "maogai-2023-12" || b?.id === CARTOGRAPHY_BANK) ? "开始本单元测验" : "开始或继续练习"} <ChevronRight size={17} />
         </button>
         {err && <p role="alert">{err}</p>}
       </section>

@@ -1,5 +1,6 @@
 import {useState} from "react";
 import "./unit-study.css";
+import {cartographyMindmaps, type MindmapNode} from "./cartographyMindmapData";
 
 export const CARTOGRAPHY_BANK = "cartography-full-review-2026-12";
 type Guide = {title:string; key:string; branches:[string,string[]][]; recall:[string,string][]; check:[string,string,string,number,string]};
@@ -465,6 +466,48 @@ const guides:Guide[] = [
   }
 ];
 
+function countNodes(node:MindmapNode):number {
+  return 1+node.children.reduce((sum,child)=>sum+countNodes(child),0);
+}
+function MindmapBranch({node,expanded,initialOpen=false}:{node:MindmapNode;expanded:boolean;initialOpen?:boolean}) {
+  const label=node.title;
+  if(!node.children.length) return <li style={{whiteSpace:"pre-line"}}>{label}</li>;
+  return <li style={{listStyle:"none"}}>
+    <details open={expanded||initialOpen}>
+      <summary style={{whiteSpace:"pre-line",color:label.startsWith("自测")?"#AD451F":undefined}}>{label}</summary>
+      <ul>{node.children.map((child,i)=><MindmapBranch key={i} node={child} expanded={expanded}/>)}</ul>
+    </details>
+  </li>;
+}
+function ChapterMindmap({n}:{n:number}) {
+  const root=cartographyMindmaps[n];
+  const [expandAll,setExpandAll]=useState(false);
+  const [revision,rerender]=useState(0);
+  function setAll(value:boolean){setExpandAll(value);rerender(x=>x+1)}
+  if(!root) return null;
+  return <div className="chapterMindmap">
+    <h3 style={{margin:"12px 0 4px"}}>完整思维导图（XMind）</h3>
+    <p style={{whiteSpace:"pre-line",fontWeight:600,margin:"8px 0"}}>{root.title}</p>
+    <small>{root.children.length} 节 · {countNodes(root)} 个节点（含章标题） · 页码对应矿大讲义印刷页</small>
+    <div style={{display:"flex",flexWrap:"wrap",gap:4,margin:"8px 0"}}>
+      <button onClick={()=>setAll(true)}>全部展开</button>
+      <button onClick={()=>setAll(false)}>全部收起</button>
+    </div>
+    <div className="studyBranches" key={revision}>
+      {root.children.map((node,i)=>
+        <details key={i} open={expandAll||(!revision&&i===0)}>
+          <summary><strong>{node.title}</strong><span>{node.children.length} 个分支</span></summary>
+          <ul>{node.children.map((child,j)=><MindmapBranch key={j} node={child} expanded={expandAll}/>)}</ul>
+        </details>
+      )}
+    </div>
+    <details>
+      <summary>全书总览 · 8章39节</summary>
+      <p style={{whiteSpace:"pre-line"}}>{cartographyMindmaps[0].title}</p>
+      <ul>{cartographyMindmaps[0].children.map((node,i)=><MindmapBranch key={i} node={node} expanded={false}/>)}</ul>
+    </details>
+  </div>
+}
 function ProjectionSketch() {
   return <figure style={{margin:"12px 0"}}>
     <svg role="img" aria-label="正轴方位、圆柱和圆锥投影经纬网简图" viewBox="0 0 480 148" style={{display:"block",width:"100%",maxWidth:640}} fill="none" stroke="currentColor" strokeWidth="1.5">
@@ -500,11 +543,14 @@ export function CartographyStudy({id}:{id:string}) {
     <button aria-expanded={open} onClick={()=>show(!open)}>{open?"合上框架，试着回想":"展开框架，核对要点"}</button>
     {open && <>
       {n===3 && <ProjectionSketch/>}
-      <div className="studyBranches">{guide.branches.map(([title,points])=>
-        <details key={title}><summary>{title}<span>{points[0].split("；")[0]}</span></summary>
-          <ul>{points.map(point=><li key={point}>{point}</li>)}</ul>
-        </details>
-      )}</div>
+      <ChapterMindmap n={n}/>
+      <details><summary>本章核心速记（精简版）</summary>
+        <div className="studyBranches">{guide.branches.map(([title,points])=>
+          <details key={title}><summary>{title}<span>{points[0].split("；")[0]}</span></summary>
+            <ul>{points.map(point=><li key={point}>{point}</li>)}</ul>
+          </details>
+        )}</div>
+      </details>
     </>}
     <div className="studyCheck">
       <small>换个问法 · 自检，不计分</small>
@@ -521,6 +567,7 @@ export function CartographyStudy({id}:{id:string}) {
         <details><summary>参考答案 / 推导关键点</summary><p>{solution}</p></details>
       </div>)}
     </details>
-    <p><small>导学为依据课程主题重新整理的考前框架，不是官方押题。完成后点击下方「开始本单元测验」进入原网站判分与错题追踪。</small></p>
+    <p><small>完整导图已按所提供 XMind 的章、节、节点层级接入。另附速记与自测，不是官方押题。完成后点击下方「开始本单元测验」进入原网站判分与错题追踪。</small></p>
   </section>
 }
+

@@ -1,0 +1,21 @@
+.listening-exam {max-width:960px;margin:auto}
+.listen-header h1{margin:8px 0}.listen-rules{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.listen-rules span{padding:7px 11px;border-radius:100px;background:var(--surfaceContainerHigh);color:var(--onSurface)}
+.listen-paper-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px;margin:19px 0}
+.listen-paper{align-items:flex-start;flex-direction:column;gap:8px;min-height:110px;text-align:left}
+.listen-paper.chosen{border-color:var(--primary);outline:2px solid var(--primary);opacity:1;background:var(--primaryContainer);color:var(--onPrimaryContainer)}
+.listen-note{display:block;line-height:1.65;margin:12px 0;color:var(--onSurfaceVariant)}
+.listen-status{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:1fr auto;gap:10px;box-shadow:0 4px 16px #0001}
+.listen-status progress,.listen-actions,.listen-error{grid-column:1/-1}
+.listen-status progress{width:100%;height:9px}.listen-right{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.listen-actions{display:flex;justify-content:flex-end;gap:8px}
+.listen-part h2{margin:0 0 12px}.listen-question{border:0;margin:16px 0 22px;padding:0}
+.listen-question legend{font-weight:700;margin-bottom:8px}.listen-option{display:flex;align-items:flex-start;gap:9px;padding:10px 11px;border:1px solid var(--outlineVariant);border-radius:12px;margin:7px 0;cursor:pointer;line-height:1.5}
+.listen-option input{width:auto;margin:4px 0;flex:none;accent-color:var(--primary)}
+.listen-option b{min-width:20px}.listen-option.picked{background:var(--primaryContainer);border-color:var(--primary);color:var(--onPrimaryContainer)}
+.listen-result h1{font-size:42px;margin:8px 0}.listen-review-group{margin:20px 0;padding-top:12px;border-top:1px solid var(--outlineVariant)}
+.listen-review-group details{padding:12px;background:var(--surfaceContainerLow);border-radius:10px;margin:10px 0;line-height:1.6}
+.listen-review{border-left:4px solid;padding:8px 12px;margin:12px 0;line-height:1.5}
+.listen-review.good{border-color:#2d8750}.listen-review.bad{border-color:#bb453d}.listen-review p{margin:6px 0}
+.listen-error{color:#b54737;font-weight:600}.listening-exam audio{display:none}
+@media(max-width:600px){.listen-paper-grid{grid-template-columns:1fr}.listen-paper{min-height:72px}.listen-status{top:0;padding:12px}.listen-option{padding:9px}.listen-status .listen-actions button{padding:7px 10px}.listen-question{margin:14px 0 20px}}

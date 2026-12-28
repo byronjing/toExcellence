@@ -5,3 +5,5 @@ dist/
 private/
 supabase/.temp/
 .DS_Store
+.listening-cache/
+public/listening/*.mp3

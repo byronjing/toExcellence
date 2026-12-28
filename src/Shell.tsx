@@ -7,12 +7,15 @@ import { flushAll } from "./practiceSync";
 import Admin, { AdminStats } from "./Admin";
 import Practice from "./Practice";
 import Memorize from "./Memorize";
+import ListeningExam from "./ListeningExam";
+import {LISTENING_BANK} from "./listeningExamCore";
 import { Action, IconAction, SymbolIcon, md } from "./material";
 
 const destinations = [
   ["", "首页", "home"],
   ["unit", "单元练习", "edit"],
   ["exam", "抽题模拟", "edit_note"],
+  ["listening", "听力模考", "headphones"],
   ["wrong", "错题重练", "check_box"],
   ["memorize", "背题", "menu_book"],
 ] as const;
@@ -340,6 +343,8 @@ export default function Shell({
               </>
             ) : page === "admin" && h.user.admin ? (
               bankId === "stats" ? <AdminStats /> : <Admin home={h} refresh={refresh} />
+            ) : page === "listening" || (bankId === LISTENING_BANK && ["unit","exam","random"].includes(page)) ? (
+              <ListeningExam uid={uid} home={h} />
             ) : isUnlisted(bankId) ? (
               <UnlistedCourse />
             ) : page === "memorize" ? (

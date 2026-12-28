@@ -1,0 +1,1343 @@
+[
+  {
+    "id": "mock-1",
+    "name": "听力模拟一",
+    "subtitle": "校园学习与日常生活",
+    "segments": [
+      {
+        "section": "A",
+        "title": "Library study room",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "Hi, I booked a group study room for Thursday at two, but our tutor has moved the meeting to Friday. Can I change the booking?"
+          },
+          {
+            "voice": "man",
+            "text": "Certainly. Let me check. The room you booked seats six people. On Friday it is free from one until three, but after that another group has reserved it."
+          },
+          {
+            "voice": "woman",
+            "text": "That should work. There are five of us. We only need about ninety minutes to discuss our presentation and practice the introduction."
+          },
+          {
+            "voice": "man",
+            "text": "Then I suggest you take the one o'clock slot. Remember to bring your student card. You have to collect the room key at the information desk on the ground floor."
+          },
+          {
+            "voice": "woman",
+            "text": "Thanks. Can we connect a laptop to the screen in the room? I want to show a few diagrams."
+          },
+          {
+            "voice": "man",
+            "text": "Yes, but you'll need an adapter. We lend them at the desk for free if you return them before the library closes."
+          },
+          {
+            "voice": "woman",
+            "text": "Perfect. I'll tell the others to arrive ten minutes early. Could you send me a new confirmation?"
+          },
+          {
+            "voice": "man",
+            "text": "Of course. You'll receive an email in a few minutes. Please cancel online if your plans change again."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "Why does the woman want to change her booking?",
+            "options": [
+              "Her tutor changed the meeting date.",
+              "She has lost her student card.",
+              "Her group needs a larger room.",
+              "The library will close on Thursday."
+            ],
+            "answer": "A",
+            "explanation": "导师将见面时间从周四改到周五。",
+            "number": 1
+          },
+          {
+            "stem": "When will the group start using the room?",
+            "options": [
+              "At twelve thirty on Friday.",
+              "At one on Friday.",
+              "At two on Friday.",
+              "At three on Friday."
+            ],
+            "answer": "B",
+            "explanation": "管理员建议周五一点的时段。",
+            "number": 2
+          },
+          {
+            "stem": "What must the woman do to get the room key?",
+            "options": [
+              "Print the confirmation.",
+              "Ask the tutor to sign a form.",
+              "Show her student card at the information desk.",
+              "Pay a small fee."
+            ],
+            "answer": "C",
+            "explanation": "去一楼咨询台出示学生卡取钥匙。",
+            "number": 3
+          },
+          {
+            "stem": "What does the man say about the laptop adapter?",
+            "options": [
+              "It must be bought online.",
+              "It works only with certain computers.",
+              "It is kept in the study room.",
+              "It can be borrowed without charge."
+            ],
+            "answer": "D",
+            "explanation": "适配器可在咨询台免费借用，闭馆前退还。",
+            "number": 4
+          }
+        ]
+      },
+      {
+        "section": "A",
+        "title": "Weekend transport",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "Are you still riding to the lake with us on Sunday? I heard the weather should be fine."
+          },
+          {
+            "voice": "man",
+            "text": "I'd like to, but my bicycle needs a new tire. The repair shop said it won't be ready until Monday."
+          },
+          {
+            "voice": "woman",
+            "text": "We could take the bus instead. There is a service from the campus gate every half hour. From the last stop, it's a short walk to the lake."
+          },
+          {
+            "voice": "man",
+            "text": "That sounds easier. How much will the bus cost?"
+          },
+          {
+            "voice": "woman",
+            "text": "Only four yuan each way with a student card. We could leave at nine. I want to visit a small exhibition near the lake before lunch."
+          },
+          {
+            "voice": "man",
+            "text": "Good idea. Should we bring something to eat? The café there was crowded last time."
+          },
+          {
+            "voice": "woman",
+            "text": "Let's buy sandwiches on Saturday evening. We can eat outside if it is warm enough. I'll bring a bottle of water and a small first aid kit."
+          },
+          {
+            "voice": "man",
+            "text": "Great. I'll check the bus timetable tonight and send you the details. Let's meet at the campus gate ten minutes before departure."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "Why can't the man ride his bicycle on Sunday?",
+            "options": [
+              "He has a class in the morning.",
+              "His bicycle is being repaired.",
+              "He is worried about the weather.",
+              "He dislikes cycling."
+            ],
+            "answer": "B",
+            "explanation": "自行车换胎，周一才能修好。",
+            "number": 5
+          },
+          {
+            "stem": "What alternative does the woman suggest?",
+            "options": [
+              "Sharing a taxi.",
+              "Walking all the way.",
+              "Taking a bus.",
+              "Renting a car."
+            ],
+            "answer": "C",
+            "explanation": "建议坐校门口发车的公交。",
+            "number": 6
+          },
+          {
+            "stem": "What does the woman want to do before lunch?",
+            "options": [
+              "Visit an exhibition.",
+              "Buy a student card.",
+              "Go swimming.",
+              "Repair the bicycle."
+            ],
+            "answer": "A",
+            "explanation": "她想先看湖边的小展览。",
+            "number": 7
+          },
+          {
+            "stem": "What will the man do that evening?",
+            "options": [
+              "Prepare sandwiches.",
+              "Book the exhibition.",
+              "Buy a first aid kit.",
+              "Check the bus timetable."
+            ],
+            "answer": "D",
+            "explanation": "男生说当天晚上查公交时刻表。",
+            "number": 8
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "title": "A campus garden",
+        "turns": [
+          {
+            "voice": "man",
+            "text": "Last spring, students at a small college turned an unused corner of campus into a vegetable garden. The original idea came from a biology class, but students from many other departments soon offered to help. At first, they planned to sell the vegetables at a weekly market. However, because the amount of food they grew was small, they decided to donate it to the campus food bank instead. The project has had another unexpected benefit. Students who had never spoken to each other before now meet regularly to water the plants and share advice. The college has provided basic tools and water, while the students organize the work themselves. Next year, they hope to add an area where visitors can learn how to grow simple vegetables in pots. The garden is open to everyone, although volunteers are asked to attend a short training session before using the tools."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "Where did the idea for the garden originally come from?",
+            "options": [
+              "A local food bank.",
+              "A weekly market.",
+              "A biology class.",
+              "A college sports team."
+            ],
+            "answer": "C",
+            "explanation": "起初是生物课提出的想法。",
+            "number": 9
+          },
+          {
+            "stem": "What did the students decide to do with their vegetables?",
+            "options": [
+              "Give them to the food bank.",
+              "Sell them to nearby restaurants.",
+              "Use all of them in class.",
+              "Send them to their families."
+            ],
+            "answer": "A",
+            "explanation": "产量较少，因此捐给校园食品援助站。",
+            "number": 10
+          },
+          {
+            "stem": "What unexpected benefit did the garden bring?",
+            "options": [
+              "It reduced the cost of college tuition.",
+              "It helped students get to know one another.",
+              "It increased the number of biology classes.",
+              "It attracted many tourists to the city."
+            ],
+            "answer": "B",
+            "explanation": "原本不认识的学生开始定期合作和交流。",
+            "number": 11
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "title": "Borrowing equipment",
+        "turns": [
+          {
+            "voice": "man",
+            "text": "Many university students need a camera, a microphone, or a calculator for only a few days. Buying such equipment can be expensive, especially when it will be used just once. To solve this problem, one university opened a lending service in its main library. Students can reserve equipment online and collect it during the day. They may keep most items for up to seven days, but cameras are limited to three days because of high demand. The service is free, provided that everything is returned on time and in good condition. During the first term, the system was not very popular. The library found that many students simply did not know it existed. After posters were placed in classrooms and teachers began mentioning the service, the number of reservations doubled. The library is now considering adding more items based on student suggestions."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "Why did the university open the equipment lending service?",
+            "options": [
+              "To make money from students.",
+              "To replace the main library.",
+              "To sell used cameras.",
+              "To help students avoid unnecessary purchases."
+            ],
+            "answer": "D",
+            "explanation": "避免为短期使用购买昂贵设备。",
+            "number": 12
+          },
+          {
+            "stem": "How long may students usually borrow a camera?",
+            "options": [
+              "Three days.",
+              "Five days.",
+              "Seven days.",
+              "Two weeks."
+            ],
+            "answer": "A",
+            "explanation": "相机需求高，借用期限为三天。",
+            "number": 13
+          },
+          {
+            "stem": "Why was the service not popular during its first term?",
+            "options": [
+              "The equipment was too old.",
+              "Students were charged a fee.",
+              "Many students were unaware of it.",
+              "The library closed too early."
+            ],
+            "answer": "C",
+            "explanation": "大多数学生不知道服务存在。",
+            "number": 14
+          },
+          {
+            "stem": "What is the library considering doing next?",
+            "options": [
+              "Moving to another building.",
+              "Adding equipment requested by students.",
+              "Increasing the borrowing fee.",
+              "Limiting each student to one item a year."
+            ],
+            "answer": "B",
+            "explanation": "根据学生建议增加可借设备。",
+            "number": 15
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "title": "Taking useful notes",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "When students listen to a lecture, they often try to write down every word the teacher says. This feels safe, but it can actually reduce understanding. While you are busy copying a sentence, you may miss the relationship between that sentence and the next one. A more effective approach is to listen for the main idea first, then record a few key terms and examples. You can use arrows to show cause and effect, or a simple table to compare two ideas. After the lecture, spend five minutes looking through your notes and try to explain the topic in your own words. If you cannot explain something, mark it as a question instead of pretending to understand it. Students sometimes believe that beautiful notes are always useful notes. In fact, what matters is whether you can use them to recall and apply the ideas later. The goal of note-taking is not to create a perfect notebook. It is to support your thinking."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "What problem can arise when students copy every word of a lecture?",
+            "options": [
+              "They may miss connections between ideas.",
+              "They may improve their handwriting too quickly.",
+              "They may finish the lecture early.",
+              "They may remember every detail without effort."
+            ],
+            "answer": "A",
+            "explanation": "不停抄写可能来不及理解句子间关系。",
+            "number": 16
+          },
+          {
+            "stem": "What does the speaker suggest doing after a lecture?",
+            "options": [
+              "Writing a new lecture for the teacher.",
+              "Sharing every note with the class.",
+              "Explaining the topic in one's own words.",
+              "Deleting all incomplete notes."
+            ],
+            "answer": "C",
+            "explanation": "课后用自己的话解释主题，检验理解。",
+            "number": 17
+          },
+          {
+            "stem": "What is the main purpose of useful notes?",
+            "options": [
+              "To look attractive.",
+              "To support later thinking and recall.",
+              "To copy the teacher accurately.",
+              "To avoid asking questions."
+            ],
+            "answer": "B",
+            "explanation": "笔记目标是辅助思考、记忆和应用。",
+            "number": 18
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "title": "Small changes in energy use",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "Many people think saving energy requires a major change in their lifestyle, but small decisions can also make a difference. For example, a person who washes clothes at a lower temperature uses less electricity to heat the water. Turning off an unused computer rather than leaving it running can save energy as well. Yet the effect of one action is often difficult to notice, so people may soon stop doing it. A useful way of building a habit is to measure something simple, such as how many hours a device remains on each day. In one student dormitory, residents placed reminders next to the light switches and recorded their electricity use every week. They did not buy any new equipment. Instead, they discovered that some lights were left on in empty rooms for long periods. The residents agreed to turn them off and saw their overall consumption fall. The lesson is that measurement helps people recognize waste and understand whether their actions are actually effective."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "Which example of energy saving is mentioned?",
+            "options": [
+              "Buying a larger washing machine.",
+              "Washing clothes at a lower temperature.",
+              "Using brighter lights.",
+              "Opening the windows at night."
+            ],
+            "answer": "B",
+            "explanation": "低温洗衣可减少加热水所需电量。",
+            "number": 19
+          },
+          {
+            "stem": "What did the dormitory residents discover?",
+            "options": [
+              "Their electricity meter was broken.",
+              "New equipment consumed less electricity.",
+              "Their rooms were too dark.",
+              "Lights were often left on in empty rooms."
+            ],
+            "answer": "D",
+            "explanation": "发现无人房间长时间亮灯。",
+            "number": 20
+          },
+          {
+            "stem": "What does the speaker think measurement helps people do?",
+            "options": [
+              "Recognize waste and evaluate their actions.",
+              "Avoid making any changes.",
+              "Purchase more electrical devices.",
+              "Compare the price of different washing machines."
+            ],
+            "answer": "A",
+            "explanation": "测量帮助发现浪费、验证措施效果。",
+            "number": 21
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "title": "Learning through mistakes",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "Imagine that you are practicing a new skill, such as speaking a foreign language. At first, mistakes may feel embarrassing, especially if other people seem more confident. But mistakes provide information about what you need to work on. A useful method is to identify the specific reason for an error. Did you forget a word, misunderstand a question, or simply speak too quickly? Each problem requires a different solution. Researchers who study learning often encourage people to practice retrieving knowledge rather than only reading it again. For instance, after studying a list of words, close your book and try to remember them without looking. Then check your answers and spend more time on the words you missed. This is more demanding than repeated reading, but it can show you which words you actually know. It is also important to avoid practicing only the easiest examples. Choose a challenge that is difficult enough to require effort, but not so difficult that you cannot make progress. Gradually, your errors become fewer and your confidence grows."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "What can mistakes tell us, according to the speaker?",
+            "options": [
+              "Which other students are more talented.",
+              "How to avoid all difficult tasks.",
+              "Which areas require further practice.",
+              "Why learning a language is impossible."
+            ],
+            "answer": "C",
+            "explanation": "错误能指出需要继续练习的具体方面。",
+            "number": 22
+          },
+          {
+            "stem": "What should a learner do after studying a list of words?",
+            "options": [
+              "Close the book and try to recall them.",
+              "Read every word aloud ten more times.",
+              "Ask someone else to learn them.",
+              "Choose only the easiest words."
+            ],
+            "answer": "A",
+            "explanation": "闭书主动回忆，再核对。",
+            "number": 23
+          },
+          {
+            "stem": "Why is repeated reading alone less useful?",
+            "options": [
+              "It always takes more time.",
+              "It may not show what the learner can really recall.",
+              "It requires too much speaking.",
+              "It makes all words equally difficult."
+            ],
+            "answer": "B",
+            "explanation": "反复阅读不能充分检验能否独立回忆。",
+            "number": 24
+          },
+          {
+            "stem": "What kind of challenge does the speaker recommend?",
+            "options": [
+              "One that is impossible to complete.",
+              "One that requires no effort.",
+              "One based entirely on competition.",
+              "One that is demanding but manageable."
+            ],
+            "answer": "D",
+            "explanation": "选择有挑战、但能够推进的任务。",
+            "number": 25
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mock-2",
+    "name": "听力模拟二",
+    "subtitle": "沟通、健康与信息技术",
+    "segments": [
+      {
+        "section": "A",
+        "title": "Research group meeting",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "Excuse me, is this the room for the student research workshop? I saw a notice on the department website."
+          },
+          {
+            "voice": "man",
+            "text": "Yes, but today's workshop begins at three thirty, not three. The instructor has been delayed by another meeting."
+          },
+          {
+            "voice": "woman",
+            "text": "Oh, I came early because I wanted to ask about the project. I'm interested in mapping, but I've never written computer code. Can beginners join?"
+          },
+          {
+            "voice": "man",
+            "text": "Of course. The first two sessions introduce the software, so no programming experience is required. Later, you'll work in small teams to make a simple map."
+          },
+          {
+            "voice": "woman",
+            "text": "Will we need to buy a special laptop or install anything before the first session?"
+          },
+          {
+            "voice": "man",
+            "text": "No special laptop is necessary. We'll use the computers in this lab. If you want to continue at home, the instructor will explain how to install the free software."
+          },
+          {
+            "voice": "woman",
+            "text": "That's good news. I also have a class next Tuesday. Is it possible to attend a different session?"
+          },
+          {
+            "voice": "man",
+            "text": "Yes. There is another group on Thursday. Talk to the instructor during the break and she can arrange it for you."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "Why will the workshop start later than planned?",
+            "options": [
+              "The instructor has another meeting.",
+              "The lab computers are broken.",
+              "There are too few students.",
+              "The room has been changed."
+            ],
+            "answer": "A",
+            "explanation": "老师被另一场会议耽搁。",
+            "number": 1
+          },
+          {
+            "stem": "What worries the woman about joining the workshop?",
+            "options": [
+              "She does not own a map.",
+              "She has no programming experience.",
+              "She cannot read the website.",
+              "She has no student card."
+            ],
+            "answer": "B",
+            "explanation": "她从未写过代码，担心不能参加。",
+            "number": 2
+          },
+          {
+            "stem": "Where will students use computers during the workshop?",
+            "options": [
+              "At home.",
+              "In the main library.",
+              "In the lab.",
+              "At the department office."
+            ],
+            "answer": "C",
+            "explanation": "使用这个实验室的电脑。",
+            "number": 3
+          },
+          {
+            "stem": "What does the man suggest if the woman cannot attend on Tuesday?",
+            "options": [
+              "Give up the project.",
+              "Ask a friend to attend instead.",
+              "Download a recorded lesson.",
+              "Ask the instructor about the Thursday group."
+            ],
+            "answer": "D",
+            "explanation": "休息时和老师沟通换到周四组。",
+            "number": 4
+          }
+        ]
+      },
+      {
+        "section": "A",
+        "title": "An appointment with a coach",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "Hello, I'd like to join the swimming club. I've been swimming for a few months, but my breathing is still a problem."
+          },
+          {
+            "voice": "man",
+            "text": "Welcome. We have a beginner session on Monday evenings and an intermediate session on Wednesday. Have you had any formal lessons?"
+          },
+          {
+            "voice": "woman",
+            "text": "Only a few at school. I can swim two lengths of the pool, but I get tired because I hold my breath for too long."
+          },
+          {
+            "voice": "man",
+            "text": "In that case, start with the Monday group. Our coach spends part of each session on breathing and body position before practicing speed."
+          },
+          {
+            "voice": "woman",
+            "text": "How many people are usually in the group? I don't want to be in a very crowded class."
+          },
+          {
+            "voice": "man",
+            "text": "We accept no more than eight beginners at a time. Each session lasts fifty minutes, and we provide a safe place to leave your belongings."
+          },
+          {
+            "voice": "woman",
+            "text": "Sounds great. Do I need to pay for a full term now?"
+          },
+          {
+            "voice": "man",
+            "text": "No. You can try one class for free and then decide whether to join. Just arrive fifteen minutes early so the coach can talk to you."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "What is the woman's main difficulty with swimming?",
+            "options": [
+              "Keeping her belongings safe.",
+              "Finding a suitable pool.",
+              "Controlling her breathing.",
+              "Swimming quickly in competitions."
+            ],
+            "answer": "C",
+            "explanation": "她憋气过久，呼吸困难。",
+            "number": 5
+          },
+          {
+            "stem": "Which session does the man recommend?",
+            "options": [
+              "Monday evening beginners.",
+              "Wednesday intermediate.",
+              "Friday morning advanced.",
+              "Sunday afternoon practice."
+            ],
+            "answer": "A",
+            "explanation": "建议先参加周一初级班。",
+            "number": 6
+          },
+          {
+            "stem": "How many people may attend the beginner group at most?",
+            "options": [
+              "Six.",
+              "Eight.",
+              "Ten.",
+              "Fifteen."
+            ],
+            "answer": "B",
+            "explanation": "初级组每次最多八人。",
+            "number": 7
+          },
+          {
+            "stem": "What can the woman do before paying for a term?",
+            "options": [
+              "Borrow a swimming costume.",
+              "Train alone for a week.",
+              "Join the advanced group.",
+              "Try one class for free."
+            ],
+            "answer": "D",
+            "explanation": "可免费试一节课再决定。",
+            "number": 8
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "title": "A quiet hour",
+        "turns": [
+          {
+            "voice": "man",
+            "text": "Some office workers complain that they spend their entire day responding to messages, yet have little time to do their main work. A small company recently tried a simple solution. Every morning, from nine to ten, employees were asked not to send messages or arrange meetings unless there was an emergency. They could use this quiet hour for tasks requiring concentration. At first, a few people worried that customers would have to wait too long for a reply. To address the concern, one employee remained available to handle urgent customer requests. After six weeks, the company asked workers about the new arrangement. Most reported that they finished important tasks earlier and felt less stressed. Some said that having a fixed time for checking messages helped them manage their day. The company did not remove its communication tools. It simply decided when they should be used."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "What was the purpose of the company's quiet hour?",
+            "options": [
+              "To shorten employees' working day.",
+              "To reduce interruptions during concentrated work.",
+              "To teach customers how to send messages.",
+              "To replace all meetings with phone calls."
+            ],
+            "answer": "B",
+            "explanation": "设置不受消息和会议干扰的专注时段。",
+            "number": 9
+          },
+          {
+            "stem": "How did the company deal with urgent customer requests?",
+            "options": [
+              "It closed the customer service department.",
+              "It asked customers to contact another company.",
+              "It answered them only in the afternoon.",
+              "One employee remained available to handle them."
+            ],
+            "answer": "D",
+            "explanation": "保留一名员工处理紧急请求。",
+            "number": 10
+          },
+          {
+            "stem": "What did most employees report after six weeks?",
+            "options": [
+              "They finished important tasks sooner.",
+              "They received a higher salary.",
+              "They had more meetings.",
+              "They needed longer lunch breaks."
+            ],
+            "answer": "A",
+            "explanation": "重要工作完成得更早，压力下降。",
+            "number": 11
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "title": "The repair café",
+        "turns": [
+          {
+            "voice": "man",
+            "text": "On the first Saturday of each month, a community center opens its repair café. People bring broken lamps, radios, toys, and other small household items. Volunteers help them find the problem and explain how it can be fixed. The café is not an ordinary repair shop, because visitors are encouraged to take part rather than simply leave an object and collect it later. Repairing an item is often cheaper than buying a replacement, but saving money is not the only reason people come. Many enjoy learning how things work, and some older volunteers appreciate the opportunity to share skills they have developed over many years. The center asks visitors to bring any replacement parts they already have. If a repair would be unsafe, volunteers explain why and recommend a professional service. The café cannot promise that every object will be repaired, but it does help people think twice before throwing useful materials away."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "How is the repair café different from an ordinary repair shop?",
+            "options": [
+              "It sells brand-new household products.",
+              "It repairs only expensive equipment.",
+              "Visitors are encouraged to join in repairs.",
+              "It charges higher prices."
+            ],
+            "answer": "C",
+            "explanation": "访客亲自参与而不是只留下物品。",
+            "number": 12
+          },
+          {
+            "stem": "Apart from saving money, why do many people visit?",
+            "options": [
+              "They want to buy more toys.",
+              "They enjoy learning how objects work.",
+              "They hope to get a job at the center.",
+              "They want to meet famous designers."
+            ],
+            "answer": "B",
+            "explanation": "很多人喜欢了解物品的工作原理。",
+            "number": 13
+          },
+          {
+            "stem": "What do volunteers do when a repair would be unsafe?",
+            "options": [
+              "Suggest contacting a professional.",
+              "Try again with more volunteers.",
+              "Ask visitors to repair it at home.",
+              "Hide the problem from visitors."
+            ],
+            "answer": "A",
+            "explanation": "解释原因并建议专业维修。",
+            "number": 14
+          },
+          {
+            "stem": "What is one purpose of the repair café?",
+            "options": [
+              "To increase sales of new products.",
+              "To teach everyone to become electricians.",
+              "To replace professional services.",
+              "To reduce unnecessary waste."
+            ],
+            "answer": "D",
+            "explanation": "鼓励修理，减少无谓丢弃。",
+            "number": 15
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "title": "Reading information online",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "When you read a surprising statement on the internet, it is natural to want to share it immediately. However, the more surprising a statement is, the more important it is to check where it came from. Start by looking at the author and the date. An article that was accurate five years ago may no longer describe the current situation. Next, try to find the original report or study rather than depending only on someone else's summary. You should also compare the claim with other reliable sources. If three websites copy the same article, they are not three independent sources of evidence. Finally, pay attention to the difference between a fact and an opinion. An expert may have an opinion about a future event, but that does not mean the event will happen exactly as predicted. Checking information takes a little time, yet it can prevent you from making decisions based on a misleading story."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "What does the speaker suggest checking first?",
+            "options": [
+              "The number of comments.",
+              "The author's identity and publication date.",
+              "The color of the website.",
+              "The cost of reading the article."
+            ],
+            "answer": "B",
+            "explanation": "先核验作者和发表时间。",
+            "number": 16
+          },
+          {
+            "stem": "Why are three websites copying the same article not enough?",
+            "options": [
+              "They may be too difficult to read.",
+              "They always contain different opinions.",
+              "They may not be independent sources.",
+              "They cannot be found by search engines."
+            ],
+            "answer": "C",
+            "explanation": "转载同一篇不能算三份独立证据。",
+            "number": 17
+          },
+          {
+            "stem": "What distinction does the speaker emphasize?",
+            "options": [
+              "The difference between fact and opinion.",
+              "The difference between written and spoken English.",
+              "The difference between news and sports.",
+              "The difference between old and new computers."
+            ],
+            "answer": "A",
+            "explanation": "区分事实和观点。",
+            "number": 18
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "title": "Walking and concentration",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "A short walk can sometimes help when you feel stuck on a problem. This does not mean that walking will solve the problem for you. Instead, changing your surroundings may give your mind a break from repeating the same thoughts. A group of students was given a simple idea-generation task. Some remained seated, while others walked slowly in a hallway before returning to write down their ideas. The students who walked produced more different suggestions on average. However, when the task required one precise factual answer, walking did not provide the same benefit. The researchers therefore warned against saying that any kind of thinking improves after exercise. For students, the useful lesson is to match the break to the task. If you are trying to find a creative approach, a short walk may help. If you need to memorize a formula, you still have to return to your desk and practice it. Rest and focused work both have important roles."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "How may a short walk help someone who feels stuck?",
+            "options": [
+              "By providing a break from repetitive thoughts.",
+              "By supplying the correct answer automatically.",
+              "By replacing the need to study.",
+              "By improving every type of memory immediately."
+            ],
+            "answer": "A",
+            "explanation": "环境变化让大脑暂时摆脱重复思路。",
+            "number": 19
+          },
+          {
+            "stem": "What did the students who walked produce on average?",
+            "options": [
+              "More correct factual answers.",
+              "Fewer written responses.",
+              "Longer mathematical formulas.",
+              "More varied suggestions."
+            ],
+            "answer": "D",
+            "explanation": "步行组平均给出更多不同创意。",
+            "number": 20
+          },
+          {
+            "stem": "What lesson does the speaker draw from the study?",
+            "options": [
+              "Students should avoid sitting altogether.",
+              "Different tasks may require different kinds of breaks.",
+              "Walking is most effective for memorizing formulas.",
+              "Exercise makes careful study unnecessary."
+            ],
+            "answer": "B",
+            "explanation": "休息方式要和任务类型匹配。",
+            "number": 21
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "title": "Managing a group project",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "In a group project, having everyone do everything may sound fair, but it can create confusion. A more useful approach is to agree on a common goal and divide the work according to people's strengths. One person might be good at collecting information, another at making diagrams, and a third at explaining the results. However, dividing the work does not mean that each person should disappear until the deadline. The team should meet briefly at regular intervals to check how the separate parts fit together. During these meetings, members should identify problems early rather than criticize someone after it is too late to fix them. A shared document can be helpful for keeping a record of important decisions. It should include what needs to be done, who is responsible, and when the work is due. If a team member is unable to finish a task, the team can then discuss a new plan. Good teamwork is not simply a collection of individual efforts. It is the process of connecting those efforts into a clear final result."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "How does the speaker recommend dividing work?",
+            "options": [
+              "Give every member the same task.",
+              "Choose tasks by drawing lots.",
+              "Divide tasks according to members' strengths.",
+              "Let one person complete everything."
+            ],
+            "answer": "C",
+            "explanation": "依照成员擅长的领域分工。",
+            "number": 22
+          },
+          {
+            "stem": "Why should a team meet regularly?",
+            "options": [
+              "To check how separate tasks fit together.",
+              "To extend every deadline.",
+              "To reduce the need for decisions.",
+              "To prevent members from working alone at all."
+            ],
+            "answer": "A",
+            "explanation": "定期检查各部分能否组成整体。",
+            "number": 23
+          },
+          {
+            "stem": "What information should a shared document contain?",
+            "options": [
+              "Only the final score.",
+              "Tasks, responsible people, and deadlines.",
+              "Personal opinions about each other.",
+              "A list of unrelated projects."
+            ],
+            "answer": "B",
+            "explanation": "记录任务、负责人和截止日期。",
+            "number": 24
+          },
+          {
+            "stem": "What does the speaker consider essential to good teamwork?",
+            "options": [
+              "Making every individual effort identical.",
+              "Avoiding all disagreements.",
+              "Completing the project without meetings.",
+              "Connecting individual efforts into one result."
+            ],
+            "answer": "D",
+            "explanation": "将个人工作连接成完整成果。",
+            "number": 25
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mock-3",
+    "name": "听力模拟三",
+    "subtitle": "学术生活与社会科技",
+    "segments": [
+      {
+        "section": "A",
+        "title": "Choosing a study method",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "Hi, you're in the physics class too, aren't you? How are you preparing for the final exam?"
+          },
+          {
+            "voice": "man",
+            "text": "I've been reading the textbook again, but I'm not sure I can solve the problems without looking at the examples."
+          },
+          {
+            "voice": "woman",
+            "text": "I had the same problem last week. I started doing a few old exercises with my notes closed. Then I wrote down the steps I couldn't remember."
+          },
+          {
+            "voice": "man",
+            "text": "That sounds useful. Are you doing a whole practice paper every day?"
+          },
+          {
+            "voice": "woman",
+            "text": "Not yet. I work on one chapter at a time. When I can solve the main types of problems, I'll try a timed paper."
+          },
+          {
+            "voice": "man",
+            "text": "I think I'll try that. Could we compare answers tomorrow? I'm free after my morning class."
+          },
+          {
+            "voice": "woman",
+            "text": "Sure. Let's meet in the library at two. Bring the two or three questions that caused you the most trouble. We don't need to go through every exercise again."
+          },
+          {
+            "voice": "man",
+            "text": "Excellent. I'll finish the chapter tonight and prepare those questions before we meet."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "What difficulty does the man have with physics?",
+            "options": [
+              "He cannot attend the final exam.",
+              "He is unsure he can solve problems independently.",
+              "He has lost his textbook.",
+              "He does not understand the exam date."
+            ],
+            "answer": "B",
+            "explanation": "读懂例题但不确定能独立解题。",
+            "number": 1
+          },
+          {
+            "stem": "What did the woman start doing last week?",
+            "options": [
+              "Reading only the answers.",
+              "Asking a teacher to take the exam.",
+              "Copying the textbook.",
+              "Doing exercises without looking at her notes."
+            ],
+            "answer": "D",
+            "explanation": "闭笔记做题并记录卡住的步骤。",
+            "number": 2
+          },
+          {
+            "stem": "What is the woman's current study approach?",
+            "options": [
+              "Working through one chapter at a time.",
+              "Completing a full paper every day.",
+              "Learning formulas without exercises.",
+              "Studying every subject in one hour."
+            ],
+            "answer": "A",
+            "explanation": "先按章练，掌握主流题型再做限时卷。",
+            "number": 3
+          },
+          {
+            "stem": "What should the man bring to the meeting?",
+            "options": [
+              "His entire collection of books.",
+              "A new calculator.",
+              "A few questions he found difficult.",
+              "A copy of the timetable."
+            ],
+            "answer": "C",
+            "explanation": "带来最卡的两三道问题。",
+            "number": 4
+          }
+        ]
+      },
+      {
+        "section": "A",
+        "title": "A delayed delivery",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "Good morning. I ordered a desk lamp from your website last Tuesday, but the delivery tracking hasn't changed for four days."
+          },
+          {
+            "voice": "man",
+            "text": "I'm sorry about that. May I have your order number? Let me check whether it has left our warehouse."
+          },
+          {
+            "voice": "woman",
+            "text": "Yes, it's on my confirmation email. Here it is. I was hoping to use the lamp for my evening study sessions."
+          },
+          {
+            "voice": "man",
+            "text": "I've found your order. It was packed on Wednesday, but the delivery company reported a problem at its local sorting center. We expect it to arrive on Friday."
+          },
+          {
+            "voice": "woman",
+            "text": "That's later than I planned, but I can wait. Will I have to pay anything extra because of the delay?"
+          },
+          {
+            "voice": "man",
+            "text": "No, there is no extra charge. We can also give you a small refund of the original delivery fee."
+          },
+          {
+            "voice": "woman",
+            "text": "Thank you. Could you send me a message when the package reaches my neighborhood?"
+          },
+          {
+            "voice": "man",
+            "text": "Certainly. I've updated your notification preference. If it has not arrived by Friday evening, contact us again so we can arrange a replacement."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "Why is the woman contacting the company?",
+            "options": [
+              "Her order appears to be delayed.",
+              "Her desk lamp is broken.",
+              "She wants to change her address.",
+              "She has been charged twice."
+            ],
+            "answer": "A",
+            "explanation": "物流四天没更新，因此联系商家。",
+            "number": 5
+          },
+          {
+            "stem": "What caused the delay?",
+            "options": [
+              "The item was out of stock.",
+              "The customer gave a wrong address.",
+              "A problem at a delivery sorting center.",
+              "The warehouse was closed for a holiday."
+            ],
+            "answer": "C",
+            "explanation": "配送公司的当地分拣中心出现问题。",
+            "number": 6
+          },
+          {
+            "stem": "When does the company expect the lamp to arrive?",
+            "options": [
+              "Wednesday evening.",
+              "Friday.",
+              "The following Monday.",
+              "Tuesday morning."
+            ],
+            "answer": "B",
+            "explanation": "预计周五到达。",
+            "number": 7
+          },
+          {
+            "stem": "What does the man offer the woman?",
+            "options": [
+              "A free second lamp.",
+              "A faster delivery subscription.",
+              "A discount on all future orders.",
+              "A partial refund of the delivery fee."
+            ],
+            "answer": "D",
+            "explanation": "退还部分原配送费用。",
+            "number": 8
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "title": "A bus information app",
+        "turns": [
+          {
+            "voice": "man",
+            "text": "In a city where buses often run late during rush hour, a group of university students developed a simple travel application. The application uses existing location information from buses to show passengers their approximate arrival times. The students did not build a new navigation system. Instead, they focused on making the information easy to understand. A passenger can see how long the next bus may take and choose to wait at the stop or walk to another nearby stop. During the first trial, some arrival estimates were inaccurate when traffic suddenly became heavy. To improve this, the group added a warning that the numbers were predictions rather than promises. The students also asked people at several bus stops whether the display was useful. Most passengers appreciated receiving some information, even when the exact arrival time was uncertain. The group plans to improve the predictions before adding more complicated features."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "What is the main function of the application?",
+            "options": [
+              "To sell bus tickets online.",
+              "To control traffic lights.",
+              "To show estimated bus arrival times.",
+              "To replace all bus drivers."
+            ],
+            "answer": "C",
+            "explanation": "利用已有车辆位置展示预计到站时间。",
+            "number": 9
+          },
+          {
+            "stem": "When were some arrival estimates inaccurate?",
+            "options": [
+              "When traffic suddenly became heavy.",
+              "When buses traveled a new route.",
+              "When students were on holiday.",
+              "When the app was first downloaded."
+            ],
+            "answer": "A",
+            "explanation": "突发拥堵会导致预测不准。",
+            "number": 10
+          },
+          {
+            "stem": "What will the students focus on next?",
+            "options": [
+              "Building a new phone.",
+              "Improving the accuracy of predictions.",
+              "Adding games to the app.",
+              "Charging passengers for information."
+            ],
+            "answer": "B",
+            "explanation": "先改善预测，再添加复杂功能。",
+            "number": 11
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "title": "The book exchange",
+        "turns": [
+          {
+            "voice": "man",
+            "text": "Last year, a university started a book exchange at the end of each term. Students could bring textbooks they no longer needed and receive points based on the condition of the books. They could use the points to obtain other books for their next courses. The project was intended to reduce costs and make better use of second-hand textbooks. However, its organizers discovered that not all textbooks were suitable for exchange. Some classes required the newest edition, and a few books contained incomplete pages. Volunteers therefore checked whether an item could still be used before accepting it. They also created a list of requested books so that students knew which titles were in high demand. In its second term, the exchange attracted more participants and began offering study guides as well. Unclaimed textbooks in good condition were donated to a local charity."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "How could students obtain books at the exchange?",
+            "options": [
+              "By answering a test.",
+              "By paying the original price.",
+              "By helping teach a class.",
+              "By using points received for donated books."
+            ],
+            "answer": "D",
+            "explanation": "捐书换积分，用积分换其他书。",
+            "number": 12
+          },
+          {
+            "stem": "What problem did the organizers discover?",
+            "options": [
+              "Some books were outdated or incomplete.",
+              "The store was too far from campus.",
+              "Students refused to read textbooks.",
+              "All books were much too expensive."
+            ],
+            "answer": "A",
+            "explanation": "有的课程需要新版，有的书缺页。",
+            "number": 13
+          },
+          {
+            "stem": "Why did volunteers create a list of requested books?",
+            "options": [
+              "To advertise new courses.",
+              "To tell students which books were in demand.",
+              "To record student exam scores.",
+              "To prevent students from donating books."
+            ],
+            "answer": "B",
+            "explanation": "帮助大家了解哪些书需求高。",
+            "number": 14
+          },
+          {
+            "stem": "What happened to unclaimed books in good condition?",
+            "options": [
+              "They were sold to the library.",
+              "They were returned to their publishers.",
+              "They were donated to a local charity.",
+              "They were thrown away."
+            ],
+            "answer": "C",
+            "explanation": "未领取且可用的书捐给当地慈善机构。",
+            "number": 15
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "title": "Indoor mapping",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "Many people are familiar with navigation applications that guide them along roads. Indoor navigation is different, because satellite signals may be weak or unavailable inside buildings. A robot that must travel through an indoor corridor may instead use a camera or other sensors to observe its surroundings. The camera records features such as corners and edges. By comparing images taken at different positions, the robot can estimate how it has moved. However, the method may become less reliable in a dark room where few features can be seen. One way to improve the system is to combine information from more than one type of sensor. Each sensor has its strengths and weaknesses. Engineers should therefore test their system under different conditions rather than reporting only the results from a bright, quiet room. The goal of such tests is to understand when the system works, when it fails, and what can be improved. A good experiment includes examples of failure, not just the best possible result."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "Why is indoor navigation different from road navigation?",
+            "options": [
+              "Indoor maps are always more accurate.",
+              "Roads have no useful visual features.",
+              "Satellite signals may be weak inside buildings.",
+              "Robots cannot move through corridors."
+            ],
+            "answer": "C",
+            "explanation": "室内卫星信号可能很弱或不可用。",
+            "number": 16
+          },
+          {
+            "stem": "What may cause camera-based motion estimates to become less reliable?",
+            "options": [
+              "A dark room with few visible features.",
+              "A room with clear corners and edges.",
+              "Using a camera at different positions.",
+              "Testing a robot more than once."
+            ],
+            "answer": "A",
+            "explanation": "暗处特征少，图像匹配可能不稳定。",
+            "number": 17
+          },
+          {
+            "stem": "What does the speaker recommend for evaluating navigation systems?",
+            "options": [
+              "Only reporting the best result.",
+              "Testing under a range of conditions.",
+              "Ignoring the weaknesses of sensors.",
+              "Using the same room for every experiment."
+            ],
+            "answer": "B",
+            "explanation": "多条件测试，包括失败情形。",
+            "number": 18
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "title": "The value of sleep",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "During examination periods, some students try to create more study time by sleeping less. This can appear to work for one evening, but it often affects concentration on the following day. When people are tired, they may read the same paragraph several times without understanding it. They can also make simple errors in calculations that would normally be easy for them. Sleep plays a role in the process of retaining new information, so cutting it short may reduce the value of the extra study time. A practical way to handle a busy week is to identify the most important tasks and schedule them during periods when you are usually alert. Less demanding activities can be done at other times. It can also help to prepare materials for the next day before going to bed, so you do not waste time looking for them in the morning. The aim is not to follow a perfect schedule. It is to make the time you spend studying genuinely effective."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "What can happen when students study while tired?",
+            "options": [
+              "They remember everything more easily.",
+              "They may make simple calculation errors.",
+              "They need less time to understand paragraphs.",
+              "They always feel more confident."
+            ],
+            "answer": "B",
+            "explanation": "疲劳时注意力下降，容易算错。",
+            "number": 19
+          },
+          {
+            "stem": "When should students schedule their most important study tasks?",
+            "options": [
+              "Immediately before bedtime.",
+              "Only after midnight.",
+              "During their lunch break in all cases.",
+              "When they are usually alert."
+            ],
+            "answer": "D",
+            "explanation": "重要任务放在通常清醒的时间段。",
+            "number": 20
+          },
+          {
+            "stem": "Why does the speaker suggest preparing materials before bed?",
+            "options": [
+              "To avoid wasting time finding them in the morning.",
+              "To eliminate the need to attend class.",
+              "To help students stay awake all night.",
+              "To make the materials more difficult."
+            ],
+            "answer": "A",
+            "explanation": "提前准备可减少次日寻找材料的时间。",
+            "number": 21
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "title": "A simple survey",
+        "turns": [
+          {
+            "voice": "woman",
+            "text": "A group of students wanted to know how often people on campus used disposable cups. At first, they planned to ask only their closest friends, because those friends were easy to contact. Their teacher explained that this might produce an unrepresentative result. People in the same social group may have similar habits, and their answers may not reflect the habits of other students. The group instead asked volunteers at several different locations and at different times of day. They used the same short questionnaire for every participant and avoided questions that suggested a preferred answer. They also reported how many people had answered, because a result based on twenty people should not be treated in exactly the same way as one based on two thousand. After collecting the responses, the group found that reusable cups were more common among people who visited a café regularly. This did not prove that visiting cafés caused people to use reusable cups. The students described it as a relationship and suggested further investigation."
+          }
+        ],
+        "questions": [
+          {
+            "stem": "Why did the teacher advise students not to ask only their friends?",
+            "options": [
+              "Friends might not have enough time.",
+              "Friends might refuse to answer the questions.",
+              "Their friends might not represent the wider student population.",
+              "Their friends would know the correct answers in advance."
+            ],
+            "answer": "C",
+            "explanation": "相同社交群体习惯可能相近，样本不具代表性。",
+            "number": 22
+          },
+          {
+            "stem": "How did the students improve their data collection?",
+            "options": [
+              "Asked people at different places and times.",
+              "Used a different questionnaire for each person.",
+              "Collected answers only at one café.",
+              "Asked questions that encouraged certain responses."
+            ],
+            "answer": "A",
+            "explanation": "在不同地点和时段向参与者询问。",
+            "number": 23
+          },
+          {
+            "stem": "Why did they report the number of participants?",
+            "options": [
+              "To identify each participant personally.",
+              "To help readers evaluate the strength of the result.",
+              "To make the report longer.",
+              "To prove every answer was correct."
+            ],
+            "answer": "B",
+            "explanation": "样本量帮助判断调查结果可信程度。",
+            "number": 24
+          },
+          {
+            "stem": "What conclusion did the group draw about café visits and reusable cups?",
+            "options": [
+              "Café visits definitely cause people to use reusable cups.",
+              "Only café workers use reusable cups.",
+              "The two behaviors were completely unrelated.",
+              "They were associated, but causation was not established."
+            ],
+            "answer": "D",
+            "explanation": "相关性不等于因果性。",
+            "number": 25
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,4 +1,5 @@
 import { UnitStudy, ExamStudy } from "./UnitStudy";
+import {LISTENING_BANK} from "./listeningExamCore";
 import { CartographyStudy, CARTOGRAPHY_BANK } from "./CartographyStudy";
 import { useEffect, useState } from "react";
 import { api, db, go, modes, type Home, type Run } from "./api";
@@ -141,6 +142,7 @@ export default function Dashboard({
             <select
               value={b?.id || ""}
               onChange={(e) => {
+                if (e.target.value === LISTENING_BANK && mode !== "wrong") { go("listening"); return; }
                 bank(e.target.value);
                 setSelected([]);
                 setFilterUnit("");

@@ -19,6 +19,11 @@ const destinations = [
   ["wrong", "错题重练", "check_box"],
   ["memorize", "背题", "menu_book"],
 ] as const;
+const CARTOGRAPHY_MOCKS: Bank = {
+  id: "cartography-mocks-local-2027",
+  name: "地图学模拟题",
+  units: ["A","B","C","D","E"].map(id => ({id, name: id + " 卷", count: 20})),
+};
 type Entry = { favorite: boolean; tag: string };
 type Library = Record<string, Entry>;
 function readLibrary(key: string): Library {
@@ -51,20 +56,24 @@ function BankCard({
   toggle?: () => void;
 }) {
   const count = bank.units.reduce((n, u) => n + u.count, 0);
+  const isMock = bank.id === CARTOGRAPHY_MOCKS.id;
   return md(
     "md-filled-card",
     { className: "bankCard " + (featured ? "feature" : "subject") },
-    <button className="cardOpen" onClick={() => go("unit/" + bank.id)}>
+    <button className="cardOpen" onClick={() => isMock
+      ? location.assign(import.meta.env.BASE_URL + "cartography-mocks.html")
+      : go("unit/" + bank.id)}>
       {md("md-ripple")}
       <span className="cover" aria-hidden="true">
         <i />
-        <SymbolIcon name="image" size={54} />
+        <SymbolIcon name={isMock ? "edit_note" : "image"} size={54} />
       </span>
       <span className="caption">
         <strong>{featured ? "现已推出" : bank.name}</strong>
         <span>
           {featured
             ? "上新的学科题库 · " + bank.name
+            : isMock ? "5 套试卷 · 100 道题 · 每卷 100 分钟" + (entry?.tag ? " · " + entry.tag : "")
             : bank.units.length +
               " 个单元 · " +
               count +
@@ -98,6 +107,10 @@ export default function Shell({
   refresh: () => void;
 }) {
   const h = listedHome(home);
+  // Local mock papers are a home-library card only, not a server-side bank.
+  const libraryBanks = h.banks.some(b => b.id === "cartography-full-review-2026-12")
+    ? [CARTOGRAPHY_MOCKS, ...h.banks]
+    : h.banks;
   const [page, bankId] = route.split("/"),
     [wide, setWide] = useState(() => innerWidth >= 760),
     [scrolled, setScrolled] = useState(false);
@@ -146,14 +159,14 @@ export default function Shell({
     setFavorite(!!library[id]?.favorite);
   }
   function openEditor() {
-    if (!h.banks.length) {
+    if (!libraryBanks.length) {
       notify("还没有可整理的题库");
       return;
     }
-    loadBank(h.banks[0].id);
+    loadBank(libraryBanks[0].id);
     edit(true);
   }
-  const visible = h.banks.filter(
+  const visible = libraryBanks.filter(
     (b) =>
       (!filter ||
         (filter === "saved" ? library[b.id]?.favorite : !library[b.id]?.tag)) &&
@@ -321,7 +334,7 @@ export default function Shell({
                   <div className="empty">
                     <SymbolIcon name="bookmarks" size={44} />
                     <h2>
-                      {!h.banks.length
+                      {!libraryBanks.length
                         ? "暂无已发布题库"
                         : filter === "saved"
                           ? "暂无匹配的收藏"
@@ -390,7 +403,7 @@ export default function Shell({
                 value={selected}
                 onChange={(e) => loadBank(e.target.value)}
               >
-                {h.banks.map((b) => (
+                {libraryBanks.map((b) => (
                   <option key={b.id} value={b.id}>
                     {b.name}
                   </option>

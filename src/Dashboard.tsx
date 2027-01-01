@@ -216,8 +216,20 @@ export default function Dashboard({
             {mistakes.filter((m) => m.mastery === 3).length} 题
           </p>
         )}
+        {b?.id === CARTOGRAPHY_BANK && (mode === "exam" || mode === "unit") && (
+          <div className="spread" style={{flexWrap:"wrap", gap:12, margin:"14px 0 18px"}}>
+            <div>
+              <strong>地图学基础 · 五套限时模拟卷</strong>
+              <p style={{margin:"4px 0"}}>每卷 100 分钟 · 含读图、计算和综合作图 · 交卷后分步自评</p>
+              <small>模拟卷在新标签页打开，答题进度保存在当前浏览器。</small>
+            </div>
+            <a href={import.meta.env.BASE_URL + "cartography-mocks.html"} target="_blank" rel="noopener noreferrer">
+              进入五套模拟卷 ↗
+            </a>
+          </div>
+        )}
         {mode === "exam" && b?.id === "maogai-2023-12" && <ExamStudy bank={b} />}
-        {mode === "exam" && !plans.length && (
+        {mode === "exam" && !plans.length && b?.id !== CARTOGRAPHY_BANK && (
           <p>管理员尚未发布本题库的组卷方案。</p>
         )}
         {mode === "unit" && b?.id === "maogai-2023-12" && activeUnit && (
